@@ -1,10 +1,10 @@
 # Golden 8 private walkthrough
 
-Public research Preview: <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app>
+Public research Preview: <https://ai-policy-atlas-preview.vercel.app>
 
 Live check: eight core routes returned HTTP 200; four-language content, persistent switching, neutral public framing, em-dash comparison cells, expected Preview boundaries, and `X-Robots-Tag: noindex` were confirmed on 2026-08-07.
 
-Deployment record: Vercel Preview `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`, status `Ready`, created 2026-08-07 at 10:11 KST; immutable URL <https://ai-policy-atlas-27ajcbsyv-ao-xus-projects.vercel.app>. It was built from the multilingual working tree based on `main` commit `5527b8d`, without creating a new Git commit.
+Archived August deployment record: Vercel Preview `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`, status `Ready`, created 2026-08-07 at 10:11 KST; immutable URL `ai-policy-atlas-27ajcbsyv-ao-xus-projects.vercel.app`. It was built from the multilingual working tree based on `main` commit `5527b8d`, without creating a new Git commit.
 
 Safety status: public research Preview, `noindex`, and separate from the human-gated Production environment. Do not promote it to Production or weaken the publication gate.
 

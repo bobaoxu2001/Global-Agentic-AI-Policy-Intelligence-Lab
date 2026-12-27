@@ -9,7 +9,7 @@ Publication class: interview research preview, not final legal publication
 
 **PASS — public Preview ready with the production publication gate intentionally closed.** The rendered dataset contains exactly six instruments and two provisions. All 15 required routes returned a successful response and displayed the persistent AI-assisted preview banner.
 
-Public Vercel Preview: <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app>
+Current [public Preview](https://ai-policy-atlas-preview.vercel.app/) updated on 27 December 2026. The original check used the former hostname `ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app`.
 
 Deployment evidence:
 

@@ -4,7 +4,7 @@
 
 **Hosted profile:** Vercel Preview, `BUILD_PROFILE=preview`
 
-**Verified URL:** <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app>
+Current [public Preview](https://ai-policy-atlas-preview.vercel.app/) updated on 27 December 2026. The original check used the former hostname `ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app`.
 
 **Evidence boundary:** this report verifies the application and portfolio delivery. It does not convert `in_review` policy records into approved publications or provide legal review.
 

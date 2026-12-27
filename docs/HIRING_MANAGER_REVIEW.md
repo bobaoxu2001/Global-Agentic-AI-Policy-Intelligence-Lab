@@ -74,7 +74,7 @@ These are not defects to “polish” inside the repository. Adding simulated pr
 
 ## Recommended interview use
 
-1. Open the [verified Preview](https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app) and state the publication boundary in one sentence.
+1. Open the [verified Preview](https://ai-policy-atlas-preview.vercel.app) and state the publication boundary in one sentence.
 2. Lead with the executive decision: approve the shared control layer; hold the universal launch decision.
 3. Trace one claim from primary source through scoped fact, implication, control, owner, and evidence gate.
 4. Use the Tencent public-information brief to show company relevance while explicitly separating disclosure from inference.

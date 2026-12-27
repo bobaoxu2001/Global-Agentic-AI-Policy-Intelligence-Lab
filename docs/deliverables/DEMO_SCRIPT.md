@@ -9,7 +9,7 @@ This is the canonical live walkthrough. It uses the **interview Preview**, not t
 
 ## Before the interview
 
-1. Use the checked public Preview at <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app> (`dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`, Vercel target `preview`, status `Ready`). If it is unavailable during the interview, use the local `preview` profile and call it a local interview Preview.
+1. Open the [public research Preview](https://ai-policy-atlas-preview.vercel.app/). If it is unavailable during the interview, use the local `preview` profile and identify it as a local research preview.
 2. Pre-open the eight routes below in order. Keep browser zoom at 90–100 percent and close unrelated tabs.
 3. Optional 10-second proof: switch the global selector to another language, open one route, refresh, and return to the interview language. Say that interface translation is a reading aid and that official evidence and downloads remain canonical.
 4. Ask permission: **“I prepared a six-minute walkthrough of how I turn policy change into a business decision. Would that be useful?”**

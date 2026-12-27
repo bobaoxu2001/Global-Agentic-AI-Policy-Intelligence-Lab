@@ -23,7 +23,7 @@
 - Kept the evidence boundary explicit in all four languages: this is an independent public-information application, not a claim of Tencent adoption, certification, compliance, control effectiveness, or a discovered control gap.
 - Linked the applied method from `/methodology` and the research footer without adding pressure to the already dense primary navigation.
 - Added focused source-allowlist, function-order, epistemic-layer, translation, responsive-layout, and immutable-source-link tests.
-- Deployed the complete presentation and freshness update to Vercel Preview as `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`; Vercel reported `Ready` at 10:11 KST and assigned immutable URL <https://ai-policy-atlas-27ajcbsyv-ao-xus-projects.vercel.app> plus the stable research alias.
+- Deployed the complete presentation and freshness update to Vercel Preview as `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`; Vercel reported `Ready` at 10:11 KST and assigned immutable URL `ai-policy-atlas-27ajcbsyv-ao-xus-projects.vercel.app` plus the stable research alias.
 - Verified the live stable route in English, Simplified Chinese, Spanish, and Portuguese; all eight core routes returned HTTP 200 with `X-Robots-Tag: noindex`, the comparison surface showed em dashes rather than visible zeroes, and the browser reported no page errors.
 
 ## 2026-08-07 public presentation cleanup
@@ -32,7 +32,7 @@
 - Reframed public UI, metadata, README copy, evidence boundaries, and downloadable research artifacts from interview/recruiting language to a neutral research-preview vocabulary.
 - Removed the Tencent role-alignment map from the public download index and generated static assets while preserving the internal source document for private preparation.
 - Added a regression test that rejects interview/recruiting framing across public source copy and all translated strings.
-- Deployed the cleaned multilingual application to Vercel Preview as `dpl_H1iQX6HgBkutXu3U683T4kyZAMVb`; Vercel reported `Ready` at 05:41 KST and assigned immutable URL <https://ai-policy-atlas-arvxv1psn-ao-xus-projects.vercel.app> plus the stable public research alias.
+- Deployed the cleaned multilingual application to Vercel Preview as `dpl_H1iQX6HgBkutXu3U683T4kyZAMVb`; Vercel reported `Ready` at 05:41 KST and assigned immutable URL `ai-policy-atlas-arvxv1psn-ao-xus-projects.vercel.app` plus the stable public research alias.
 - Re-checked ten key live routes and downloads for HTTP 200, confirmed the removed role-alignment download returns 404, verified persistent Chinese selection and zero public interview-term matches, and preserved `X-Robots-Tag: noindex`.
 - Preserved the Preview-only boundary: no Production promotion, no publication-status change, and no weakening of the human review gate.
 
@@ -43,7 +43,7 @@
 - Preserved the analytical boundary: the refresh is a selective, source-linked change note, not universal product-scope advice, a complete jurisdictional survey, or an owner-approved structured-corpus publication.
 - Designated [the six-minute interview demo](deliverables/DEMO_SCRIPT.md) as the canonical spoken talk track; [the Golden 8 demo](GOLDEN_8_DEMO_SCRIPT.md) remains its route and evidence checklist.
 - Added a persistent global selector for English, Simplified Chinese, Spanish, and Portuguese across the interview and supporting research routes. Official evidence, IDs, legal text, dates, formulas, and English downloads remain canonical rather than being overwritten by presentation translations.
-- Deployed the multilingual application snapshot to Vercel Preview as `dpl_DC6SxH9BWoS7J3ahxQeUz2gsNn6N`; Vercel reported `Ready` at 22:55 KST and assigned immutable URL <https://ai-policy-atlas-c8bcar10f-ao-xus-projects.vercel.app> plus the stable interview alias.
+- Deployed the multilingual application snapshot to Vercel Preview as `dpl_DC6SxH9BWoS7J3ahxQeUz2gsNn6N`; Vercel reported `Ready` at 22:55 KST and assigned immutable URL `ai-policy-atlas-c8bcar10f-ao-xus-projects.vercel.app` plus the stable interview alias.
 - Re-checked the stable Preview on 2026-08-06 across ten key routes for HTTP 200, four-language assets, live Spanish selection on `/controls`, unchanged evidence IDs, browser errors, and `X-Robots-Tag: noindex`.
 - Recorded the source boundary accurately: the deployment used the reviewed application-refresh snapshot based on `main` commit `5527b8d`; no new Git commit was created, so this is not described as a committed release.
 - Preserved the Preview-only boundary: no Production promotion, no publication-status change, and no weakening of the human review gate.
@@ -98,7 +98,7 @@ For historical comparison, the 2026-07-14 release pass completed:
 - live Vercel Preview: seven key routes and all 24 downloads returned HTTP 200;
 - in-app browser: desktop/mobile layouts, primary CTA, 13 work-sample cards, banner, and console verified without horizontal overflow or console errors.
 
-Live research Preview: <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app> — preview-only; deployment `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw`; multilingual applied AI RMF, current 2026-08-07 policy posture, neutral public framing, HTTP routes, browser behavior, sources, and `noindex` checked 2026-08-07.
+Open the [live research Preview](https://ai-policy-atlas-preview.vercel.app/). On 27 December 2026, the review site was restored on a new alias and checked across 19 desktop routes and five mobile routes. The policy snapshot still reflects 7 August 2026. Historical deployment identifiers below and above refer to the original review.
 
 Historical release evidence: [Portfolio QA Report — 2026-07-14](PORTFOLIO_QA_REPORT_2026-07-14.md). Current policy change note: [Policy Refresh — 2026-08-06](deliverables/POLICY_REFRESH_2026-08-06.md).
 

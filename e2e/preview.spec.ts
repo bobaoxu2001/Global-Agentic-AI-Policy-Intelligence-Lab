@@ -232,16 +232,21 @@ test('applied AI RMF preserves evidence links and responsive reading order acros
   }
 });
 
-test('capture intended desktop and mobile QA evidence', async ({ page }) => {
-  test.skip(process.env.CAPTURE_QA_SCREENSHOTS !== '1', 'Evidence capture is opt-in outside CI');
-  const output = path.join(process.cwd(), 'design', 'screenshots', 'golden-8-final-qa');
+test('capture intended desktop and mobile QA evidence', async ({ page }, testInfo) => {
+  const output = process.env.CAPTURE_QA_SCREENSHOTS === '1'
+    ? path.join(process.cwd(), 'design', 'screenshots', 'golden-8-final-qa')
+    : testInfo.outputPath('screenshots');
   fs.mkdirSync(output, { recursive: true });
   await page.setViewportSize({ width: 1440, height: 900 });
   for (const [name, route] of [['dashboard', '/'], ['tracker', '/instruments'], ['gdpr-art22', '/provisions/eu-gdpr%3Aart22'], ['china-art9', '/provisions/cn-genai-interim-measures%3Aart9'], ['comparison', '/compare']] as const) {
-    await page.goto(route); await page.screenshot({ path: path.join(output, `desktop-${name}.png`) });
+    expect((await page.goto(route))?.status()).toBe(200);
+    await expect(page.locator('main').first()).toBeVisible();
+    await page.screenshot({ path: path.join(output, `desktop-${name}.png`) });
   }
   await page.setViewportSize({ width: 390, height: 844 });
   for (const [name, route] of [['dashboard', '/'], ['tracker', '/instruments'], ['gdpr-art22', '/provisions/eu-gdpr%3Aart22']] as const) {
-    await page.goto(route); await page.screenshot({ path: path.join(output, `mobile-${name}.png`) });
+    expect((await page.goto(route))?.status()).toBe(200);
+    await expect(page.locator('main').first()).toBeVisible();
+    await page.screenshot({ path: path.join(output, `mobile-${name}.png`) });
   }
 });

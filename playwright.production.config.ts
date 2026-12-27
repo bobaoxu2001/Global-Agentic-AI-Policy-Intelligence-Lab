@@ -9,7 +9,7 @@ export default defineConfig({
   timeout: 60_000,
   use: { baseURL: 'http://localhost:3101', launchOptions: executablePath ? { executablePath } : undefined },
   webServer: {
-    command: 'npx next dev -p 3101',
+    command: process.env.TEST_COMPILED_UI === '1' ? 'npx next start -p 3101' : 'npx next dev -p 3101',
     url: 'http://localhost:3101',
     env: { BUILD_PROFILE: 'production' },
     reuseExistingServer: false,

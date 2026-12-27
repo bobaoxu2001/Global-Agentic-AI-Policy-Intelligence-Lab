@@ -114,6 +114,8 @@ npm run build:preview
 | `npm run build:preview` | AI-assisted research preview build |
 | `npm run build:production` | Eligible only after publication validation passes |
 
+CI builds the approved production profile when validation passes. While the sole blocker is the absence of published instruments, CI verifies the release command refuses publication, checks that every rendered collection is empty, compiles that empty UI on an isolated runner, tests it in Chromium and discards it. Any additional validation error fails CI. Preview tests always capture eight screenshots under Playwright's test output directory. Set `CAPTURE_QA_SCREENSHOTS=1` only to refresh the local design evidence.
+
 Browser suites remain available as `test:e2e`, `test:e2e:preview`, and `test:e2e:production`. They are not required to understand the portfolio and should be run in an approved browser-testing environment.
 
 ## Suggested product walkthrough

@@ -22,6 +22,10 @@ jobs:
       - run: npm run build:preview
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e:preview
+      - name: Verify five desktop and three mobile screenshots
+        run: |
+          test "$(find test-results -type f -name 'desktop-*.png' -size +0c | wc -l)" -eq 5
+          test "$(find test-results -type f -name 'mobile-*.png' -size +0c | wc -l)" -eq 3
       - run: npm run generate:preview-exports
       - name: Generated preview exports are committed
         run: git diff --exit-code -- public/downloads/
@@ -65,13 +69,32 @@ jobs:
       - run: npm ci
       - name: Check the production publication gate
         id: gate
+        env:
+          BUILD_PROFILE: production
+        run: npx tsx scripts/check-publication-gate.ts
+      - name: Build approved production or verify the empty production UI
+        env:
+          CORPUS_STATE: ${{ steps.gate.outputs.state }}
+          BUILD_PROFILE: production
         run: |
-          if npm run validate:production; then
-            echo "publication_ready=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "publication_ready=false" >> "$GITHUB_OUTPUT"
-            echo "Production corpus is not ready for publication; this is reported, not treated as CI failure."
-          fi
-      - name: Build production only after the publication gate passes
-        if: steps.gate.outputs.publication_ready == 'true'
-        run: npm run build:production
+          case "$CORPUS_STATE" in
+            approved)
+              npm run build:production
+              ;;
+            empty)
+              # Check the actual release command refuses the unreviewed corpus.
+              gate_log="$RUNNER_TEMP/publication-gate.log"
+              if npm run build:production >"$gate_log" 2>&1; then
+                echo "Unreviewed corpus was allowed to build"
+                exit 1
+              fi
+              grep -F '[R8-publication-empty]' "$gate_log"
+              test ! -e .next/BUILD_ID
+              # Compile the zero-record renderer for a local browser check only.
+              trap 'rm -rf .next' EXIT
+              npx next build
+              npx playwright install --with-deps chromium
+              TEST_COMPILED_UI=1 npm run test:e2e:production
+              ;;
+            *) exit 1 ;;
+          esac

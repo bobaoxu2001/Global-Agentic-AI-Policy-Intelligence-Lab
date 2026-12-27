@@ -21,3 +21,9 @@ New Vercel projects may enable Deployment Protection by default. Before describi
 5. Create a branch or pull request. Vercel will create a Preview deployment with `VERCEL_ENV=preview`.
 
 Production remains subject to the formal human publication workflow. AI-assisted preview approval is never treated as publication approval.
+
+## Stable public link
+
+Use <https://ai-policy-atlas-preview.vercel.app/> for public review. After a verified Preview build, update this alias to the new Preview deployment in the same team. Check that the alias works without login and that the response carries `X-Robots-Tag: noindex`. Keep other builds protected.
+
+The separate `ai-policy-atlas-ax2183-5057` redirect project contains only [the redirect configuration](../ops/preview-redirect/vercel.json). Deploy only that directory to this project. Its temporary redirect preserves paths and query strings. Never upload the application or its research corpus to the redirect project. Check both the dashboard and a deep link after changing an alias.

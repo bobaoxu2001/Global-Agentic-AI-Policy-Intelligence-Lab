@@ -19,7 +19,8 @@ const routes = [
 test('all preview routes render with persistent boundaries', async ({ page }) => {
   for (const route of routes) {
     const response = await page.goto(route);
-    expect(response?.status(), route).toBeLessThan(400);
+    expect(response?.status(), route).toBe(200);
+    expect(response?.headers()['x-robots-tag'], route).toContain('noindex');
     await expect(page.getByTestId('preview-banner'), route).toContainText('AI-ASSISTED RESEARCH PREVIEW');
     await expect(page.locator('body'), route).not.toContainText('EU AI Act');
     await expect(page.locator('body'), route).not.toContainText('ARIA');

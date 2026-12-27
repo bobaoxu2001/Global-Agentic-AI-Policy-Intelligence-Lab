@@ -4,7 +4,7 @@
 
 > **Readiness split:** the applied policy research portfolio is ready for public review; the structured production corpus remains publication-gated. AI-assisted preview research is not legal advice and has not completed independent human legal review.
 
-[Open the live research Preview — preview-only](https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app)
+[Open the live research Preview — preview-only](https://ai-policy-atlas-preview.vercel.app)
 
 ![AI Policy Atlas live research overview](design/screenshots/live-qa/home-desktop.jpg)
 
@@ -15,7 +15,7 @@ The project demonstrates six parts of an applied global AI policy research workf
 1. **Monitor:** a [July-August policy-change refresh](docs/deliverables/POLICY_REFRESH_2026-08-06.md), [dated global policy intelligence brief](docs/deliverables/GLOBAL_AI_POLICY_INTELLIGENCE_BRIEF_2026-08-06.md), and [agentic AI / semiconductor / compute / cloud radar](docs/deliverables/EMERGING_TECH_POLICY_RADAR.md).
 2. **Synthesize:** an [executive briefing deck](docs/deliverables/Global_AI_Policy_Executive_Briefing.pptx), [decision brief](docs/deliverables/EXECUTIVE_DECISION_BRIEF.md), and [policy memo](docs/deliverables/POLICY_MEMO_HUMAN_OVERSIGHT_AND_DISCLOSURE.md).
 3. **Translate:** a [business implications matrix](docs/deliverables/BUSINESS_IMPLICATIONS_MATRIX.md) and [Tencent public-information implications brief](docs/deliverables/TENCENT_PUBLIC_INFORMATION_IMPLICATIONS_BRIEF.md) connecting policy signals to business, product, cloud, security, and engineering questions.
-4. **Operationalize:** an [applied AI risk-management method](https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app/risk-management) that separates NIST foundation, Atlas proposal, and product decision question across GOVERN, MAP, MEASURE, and MANAGE.
+4. **Operationalize:** an [applied AI risk-management method](https://ai-policy-atlas-preview.vercel.app/risk-management) that separates NIST foundation, Atlas proposal, and product decision question across GOVERN, MAP, MEASURE, and MANAGE.
 5. **Engage:** a [policy-position sample](docs/deliverables/POLICY_POSITION_NOTE_SAMPLE.md), [consultation response](docs/deliverables/CONSULTATION_RESPONSE_SAMPLE.md), [speaking brief](docs/deliverables/SPEAKING_BRIEF_SAMPLE.md), [industry initiatives tracker](docs/deliverables/INDUSTRY_INITIATIVES_TRACKER.md), [stakeholder landscape](docs/deliverables/STAKEHOLDER_LANDSCAPE.json), and [fictional meeting brief](docs/deliverables/MEETING_BRIEF_SAMPLE.md).
 6. **Calibrate:** source tiers, lifecycle status, confidence, fact → inference → recommendation chains, an [ADRS sensitivity note](docs/deliverables/ADRS_SENSITIVITY_NOTE.md), and [generated corpus analysis](docs/deliverables/POLICY_CORPUS_DESCRIPTIVE_ANALYSIS.md) with explicit denominators.
 
@@ -83,7 +83,7 @@ Production selection excludes `fixture:true` data and renders only eligible `pub
 
 The curated structured snapshot contains only `eu-gdpr`, `eu-gdpr:art22`, `us-co-sb26-189`, `us-eo-14179`, `cn-ai-labeling-measures`, `cn-genai-interim-measures`, `cn-genai-interim-measures:art9`, and `sg-mgf-genai`, plus validated dependencies. It is AI-assisted, source-traceable work prepared for public research review, not legal publication.
 
-The public research Preview is live at <https://ai-policy-atlas-ax2183-5057-ao-xus-projects.vercel.app>. Vercel deployment `dpl_DprKHMMgCsxV3CMNcVNyyrps2Wmw` was created on 2026-08-07 at 10:11 KST with target `preview` and reached `Ready`; its immutable URL is <https://ai-policy-atlas-27ajcbsyv-ao-xus-projects.vercel.app>. The stable alias was checked across eight core routes for HTTP 200, four-language persistence, the current 7 August policy posture, canonical source links, em-dash comparison cells, browser behavior, and `X-Robots-Tag: noindex`. The deployment came from the multilingual working tree based on `main` commit `5527b8d`; no new Git commit was created, so it must not be described as a committed release. It remains a Preview-only research artifact, not a Production publication.
+The [public research Preview](https://ai-policy-atlas-preview.vercel.app/) serves the six-instrument research snapshot. The December 2026 hosting refresh did not change its August research date or its review status. The public link is a stable alias for a Vercel Preview. The structured corpus still requires independent human review. See the [deployment guide](docs/VERCEL_PREVIEW_DEPLOYMENT.md) for the separate legacy redirect and verification procedure.
 
 ## Local setup and validation
 

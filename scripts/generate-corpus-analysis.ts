@@ -1,5 +1,4 @@
-import fs from 'node:fs';
-import path from 'node:path';
+import { publishArtifacts } from './artifacts';
 import changelog from '../src/data/content/changelog.json';
 import controlMaps from '../src/data/content/control-provision-map.json';
 import controls from '../src/data/content/controls.json';
@@ -108,14 +107,6 @@ For portfolio review, the repository formally treats the current data as a **cur
 Do not use these counts to rank jurisdictions, infer a missing obligation, estimate enforcement, claim comprehensive coverage, or calibrate ADRS. The appropriate decision is to use the data for workflow and evidence-design review while expanding and independently reviewing the corpus before publication.
 `;
 
-const outputPath = path.join(process.cwd(), 'docs/deliverables/POLICY_CORPUS_DESCRIPTIVE_ANALYSIS.md');
-if (process.argv.includes('--check')) {
-  if (!fs.existsSync(outputPath) || fs.readFileSync(outputPath, 'utf8') !== output) {
-    console.error('[corpus-analysis] stale: docs/deliverables/POLICY_CORPUS_DESCRIPTIVE_ANALYSIS.md');
-    process.exit(1);
-  }
-  console.log('[corpus-analysis] OK — descriptive analysis is current');
-} else {
-  fs.writeFileSync(outputPath, output);
-  console.log('[corpus-analysis] wrote docs/deliverables/POLICY_CORPUS_DESCRIPTIVE_ANALYSIS.md');
-}
+publishArtifacts('corpus-analysis', new Map([
+  ['docs/deliverables/POLICY_CORPUS_DESCRIPTIVE_ANALYSIS.md', output],
+]));

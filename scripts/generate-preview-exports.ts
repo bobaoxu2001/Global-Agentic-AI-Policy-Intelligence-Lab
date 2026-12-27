@@ -1,11 +1,9 @@
-import fs from 'node:fs';
-import path from 'node:path';
+import { publishArtifacts } from './artifacts';
 import instruments from '../src/data/content/instruments.json';
 import provisions from '../src/data/content/provisions.json';
 import sources from '../src/data/content/sources.json';
 import { approvedPreviewIds, previewManifest } from '../src/lib/validation/previewManifest';
 
-const root = process.cwd();
 const approvedIds = approvedPreviewIds();
 const recordsById = new Map<string, { id: string }>();
 for (const record of instruments) recordsById.set(record.id, record);
@@ -57,19 +55,4 @@ const outputs = new Map([
   ['public/downloads/golden-8-source-register.md', sourceRegister],
 ]);
 
-const checkOnly = process.argv.includes('--check');
-let stale = false;
-for (const [relativePath, expected] of outputs) {
-  const target = path.join(root, relativePath);
-  if (checkOnly) {
-    if (!fs.existsSync(target) || fs.readFileSync(target, 'utf8') !== expected) {
-      console.error(`[preview-exports] stale: ${relativePath}`);
-      stale = true;
-    }
-  } else {
-    fs.writeFileSync(target, expected);
-    console.log(`[preview-exports] wrote ${relativePath}`);
-  }
-}
-if (stale) process.exit(1);
-if (checkOnly) console.log('[preview-exports] OK — generated artifacts are current');
+publishArtifacts('preview-exports', outputs);

@@ -1,3 +1,4 @@
+import { publishArtifacts } from './artifacts';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -22,9 +23,6 @@ const exports = new Map([
   ['docs/deliverables/Global_AI_Policy_Executive_Briefing.pptx', 'public/downloads/Global_AI_Policy_Executive_Briefing.pptx'],
 ]);
 
-const checkOnly = process.argv.includes('--check');
-let stale = false;
-
 const publicNameByCanonicalName = new Map(
   [...exports.entries()].map(([sourcePath, outputPath]) => [path.basename(sourcePath), path.basename(outputPath)]),
 );
@@ -38,23 +36,8 @@ function publicArtifact(sourcePath: string, source: Buffer) {
   return Buffer.from(markdown);
 }
 
+const outputs = new Map<string, Buffer>();
 for (const [sourcePath, outputPath] of exports) {
-  const source = path.join(root, sourcePath);
-  const output = path.join(root, outputPath);
-  const expected = publicArtifact(sourcePath, fs.readFileSync(source));
-
-  if (checkOnly) {
-    if (!fs.existsSync(output) || !fs.readFileSync(output).equals(expected)) {
-      console.error(`[portfolio-exports] stale: ${outputPath}`);
-      stale = true;
-    }
-    continue;
-  }
-
-  fs.mkdirSync(path.dirname(output), { recursive: true });
-  fs.writeFileSync(output, expected);
-  console.log(`[portfolio-exports] wrote ${outputPath}`);
+  outputs.set(outputPath, publicArtifact(sourcePath, fs.readFileSync(path.join(root, sourcePath))));
 }
-
-if (stale) process.exit(1);
-if (checkOnly) console.log('[portfolio-exports] OK — generated artifacts are current');
+publishArtifacts('portfolio-exports', outputs);
